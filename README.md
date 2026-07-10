@@ -2,8 +2,8 @@
 
 Free study material to help you prepare for and pass the **Claude Certified Architect – Foundations exam (CCAR-F)** on your first try.
 
-Created by **[Tech with Koushik](https://youtube.com/@techwithkoushik)** 🎥
-📺 **Full video walkthrough:** YOUR_VIDEO_LINK
+Created by **[Tech with Koushik](https://youtube.com/@techwithkoushikofficial)** 🎥
+📺 **Full video walkthrough:** https://www.youtube.com/watch?v=dtmEJz6nHM0
 
 ---
 
@@ -45,9 +45,9 @@ For the full explanation of every concept, watch the video: **YOUR_VIDEO_LINK**
 
 ## 💬 Get personalized help
 
-Preparing for the exam? Comment on the [video](YOUR_VIDEO_LINK) with **your exam date** and **the topic you find hardest** — I reply to every comment with a specific tip.
+Preparing for the exam? Comment on the https://www.youtube.com/watch?v=dtmEJz6nHM0 with **your exam date** and **the topic you find hardest** — I reply to every comment with a specific tip.
 
-🔔 **Subscribe for more Claude & AI certification prep:** [Tech with Koushik](https://youtube.com/@techwithkoushik)
+🔔 **Subscribe for more Claude & AI certification prep:** [Tech with Koushik](https://youtube.com/@techwithkoushikofficial)
 
 ---
 
